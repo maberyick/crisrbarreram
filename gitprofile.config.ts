@@ -119,7 +119,7 @@ const CONFIG = {
     {
       company: 'Cleveland Clinic',
       position: 'Data Scientist III',
-      from: 'Mar 2026',
+      from: 'Jan 2026',
       to: 'Present',
       companyLink: 'https://my.clevelandclinic.org',
     },
@@ -127,7 +127,7 @@ const CONFIG = {
       company: 'Cleveland Clinic',
       position: 'Software Developer II',
       from: 'Nov 2024',
-      to: 'Mar 2026',
+      to: 'Nov 2025',
       companyLink: 'https://my.clevelandclinic.org',
     },
     {
