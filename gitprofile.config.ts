@@ -124,6 +124,13 @@ const CONFIG = {
       companyLink: 'https://my.clevelandclinic.org',
     },
     {
+      company: 'Cleveland Clinic',
+      position: 'Software Developer II',
+      from: 'Nov 2024',
+      to: 'Mar 2026',
+      companyLink: 'https://my.clevelandclinic.org',
+    },
+    {
       company: 'Genentech',
       position: 'Imaging Scientist Intern',
       from: 'Jun 2023',
@@ -158,7 +165,7 @@ const CONFIG = {
       institution: 'Georgia Tech & Emory University',
       degree: 'Ph.D., Biomedical Engineering',
       from: 'Aug 2020',
-      to: 'May 2025',
+      to: 'Spring 2026',
     },
     {
       institution: 'National University of Colombia',
