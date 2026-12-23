@@ -216,6 +216,7 @@ dialog[open]{border-radius:22px}
  .proj .home p{margin-top:.35rem}.facts{font-size:.95rem;margin-top:.5rem;gap:.2rem 1rem}.proj .acts{margin-top:.6rem}.proj .reach{margin-top:.3rem}
  .flow{gap:.12rem!important;margin-top:.4rem}.card .acts{margin-top:.5rem}.card .go{padding:.45rem 1rem}
 }
-/* three projects: one row, a list on a phone */
-@media(min-width:46.01rem){.gallery{grid-template:minmax(0,1fr)/repeat(3,minmax(0,1fr))!important;flex-basis:24rem!important}.gallery li,.gallery li:nth-child(n){grid-column:auto!important}}
-@media(max-width:46rem){.gallery li{max-height:10.5rem!important}}
+/* six projects: three over two rows on a desktop, a list on a phone, one row sideways */
+@media(min-width:46.01rem) and (min-height:30.01rem){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))!important}.gallery li,.gallery li:nth-child(n+4){grid-column:auto!important}}
+@media(max-height:30rem) and (min-width:40rem){.gallery{grid-template-columns:repeat(6,minmax(0,1fr))!important}}
+@media(max-width:46rem) and (max-height:42.5rem){.gallery .say{font-size:.88rem;line-height:1.18}}
