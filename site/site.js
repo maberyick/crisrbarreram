@@ -35,3 +35,8 @@ document.querySelectorAll('dialog').forEach(d=>{
   d.addEventListener('close',()=>{if(location.hash==='#'+d.id)history.replaceState(null,'','#work')});
 });
 addEventListener('popstate',show);show();
+
+// Details page: point at or tap a note to light up its part
+document.querySelectorAll('.stack').forEach(s=>{const L=[...s.querySelectorAll('li')],D=s.querySelectorAll('.tall i'),P=s.querySelectorAll('.tall path');let kept=-1;
+const show=k=>{s.classList.toggle('pick',k>=0);[L,D,P].forEach(g=>g.forEach((e,j)=>e.classList.toggle('on',j===k)));if(k>=0)s.style.setProperty('--y',D[k].style.top)};
+L.forEach((e,k)=>{e.addEventListener('pointerenter',v=>v.pointerType==='mouse'&&show(k));e.addEventListener('pointerleave',v=>v.pointerType==='mouse'&&show(kept));e.addEventListener('click',()=>{kept=kept===k?-1:k;show(kept)})})});
